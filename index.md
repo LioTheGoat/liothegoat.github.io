@@ -4,7 +4,7 @@ Welcome to My Protfolio Hello! My name is [LA]
 
 -Project 1: Description
 
--Project 2: Description
+-[Project 2: robo rally stem lab](robo-rally.md)
 
 ## About Me 
 
