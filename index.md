@@ -2,7 +2,7 @@ Welcome to My Protfolio Hello! My name is [LA]
 
 ## Projects
 
--Project 1: Description
+-Project 1: [VEX VR](vex-vr.md)
 
 -[Project 2: robo rally stem lab](robo-rally.md)
 
